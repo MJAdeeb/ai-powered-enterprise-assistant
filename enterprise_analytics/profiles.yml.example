@@ -1,0 +1,8 @@
+
+enterprise_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: E:/AI_Engineering/enterprise_assistant/database/enterprise_analytics.duckdb
+      threads: 1

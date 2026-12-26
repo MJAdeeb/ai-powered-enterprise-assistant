@@ -1,0 +1,199 @@
+﻿test_id,question,expected_category,predicted_category,classification_pass,answer_pass,status,missing_terms,forbidden_terms,response_time_seconds,matched_alternatives,answer
+RAG-01,What is the company's attendance policy?,RAG,RAG,True,True,PASS,,,6.2,,"Based on the company's attendance policy:
+
+* Employees are expected to be present during scheduled working hours [Employee-Handbook.pdf, p. 6].
+* If an emergency prevents an employee from coming to work, they should contact their manager as soon as possible [Employee-Handbook.pdf, p. 6].
+* The company should know when an employee will not be coming in whenever possible [Employee-Handbook.pdf, p. 6].
+* The company will excuse unreported absences in cases of serious accidents and acute medical emergencies [Employee-Handbook.pdf, p. 6]."
+RAG-02,What are the company's confidentiality and data protection rules?,RAG,RAG,True,True,PASS,,,4.61,,"Based on the provided handbook, the company's confidentiality and data protection rules include the following employee responsibilities, company commitments, and consequences:
+
+**Employee Responsibilities (What you must do):**
+* Lock or secure confidential information at all times [Employee-Handbook.pdf, p. 7].
+* Shred confidential documents when they’re no longer needed [Employee-Handbook.pdf, p. 7].
+* Make sure you view confidential information on secure devices only [Employee-Handbook.pdf, p. 7].
+* Only disclose information to other employees when it’s necessary and authorized [Employee-Handbook.pdf, p. 7].
+* Keep confidential documents inside the company’s premises unless it’s absolutely necessary to move them [Employee-Handbook.pdf, p. 7].
+* Act responsibly when handling confidential information [Employee-Handbook.pdf, p. 7].
+
+**Employee Prohibitions (What you must not do):**
+* Use confidential information for personal benefit or profit [Employee-Handbook.pdf, p. 7].
+* Disclose confidential information to anyone outside of the company [Employee-Handbook.pdf, p. 7].
+* Replicate confidential documents and files and store them on insecure devices [Employee-Handbook.pdf, p. 7].
+
+**Company Commitments:**
+* Restrict and monitor access to sensitive data [Employee-Handbook.pdf, p. 7].
+* Develop transparent data collection procedures [Employee-Handbook.pdf, p. 7].
+* Train employees in online privacy and security measures [Employee-Handbook.pdf, p. 7].
+* Build secure networks to protect online data from cyberattacks [Employee-Handbook.pdf, p. 7].
+* Establish data protection practices (e.g. secure locks, data encryption, frequent backups, access authorization) [Employee-Handbook.pdf, p. 7].
+
+**Disciplinary Consequences:**
+* The company will terminate any employee who breaches confidentiality guidelines for personal profit [Employee-Handbook.pdf, p. 7].
+* The company may discipline any unintentional breach of this policy depending on its frequency and seriousness [Employee-Handbook.pdf, p. 8].
+* The company will terminate employees who repeatedly disregard this policy, even when they do so unintentionally [Employee-Handbook.pdf, p. 8]."
+RAG-03,How should employees report workplace harassment?,RAG,RAG,True,True,PASS,,,4.65,,"If you are being harassed, you may choose to talk to any of the following people:
+
+* **Offenders:** You can talk to the offender directly in an effort to resolve the harassment if you suspect they do not realize they are guilty of it, which is appropriate for cases of minor harassment [Employee-Handbook.pdf, p. 8]. You should avoid using this approach with customers or stakeholders [Employee-Handbook.pdf, p. 8].
+* **HR:** You can reach out to HR in any case of harassment, and you should contact HR as soon as possible for your safety in cases of serious harassment or if your manager is involved in your claim [Employee-Handbook.pdf, p. 9].
+* **Your manager:** You may reach out to your manager if customers, stakeholders, or team members are involved in your claim [Employee-Handbook.pdf, p. 8]."
+RAG-04,What should an employee do if they suspect workplace violence?,RAG,RAG,True,True,PASS,,,1.7,violence -> being violent,"If an employee suspects that someone is being violent, they should report it to HR [Employee-Handbook.pdf, p. 9]."
+RAG-05,How should employees protect confidential company information?,RAG,RAG,True,True,PASS,,,2.62,,"To protect confidential company information, employees must:
+
+* Lock or secure confidential information at all times [Employee-Handbook.pdf, p. 7].
+* Shred confidential documents when they are no longer needed [Employee-Handbook.pdf, p. 7].
+* Make sure to view confidential information on secure devices only [Employee-Handbook.pdf, p. 7].
+* Only disclose information to other employees when it is necessary and authorized [Employee-Handbook.pdf, p. 7].
+* Keep confidential documents inside the company's premises unless it is absolutely necessary to move them [Employee-Handbook.pdf, p. 7].
+
+Employees must not:
+* Use confidential information for personal benefit or profit [Employee-Handbook.pdf, p. 7].
+* Disclose confidential information to anyone outside of the company [Employee-Handbook.pdf, p. 7].
+* Replicate confidential documents and files and store them on insecure devices [Employee-Handbook.pdf, p. 7]."
+RAG-06,What should an employee do if an emergency prevents them from attending work?,RAG,RAG,True,True,PASS,,,3.05,,"If an emergency prevents you from coming to work one day, you should contact your manager as soon as possible [Employee-Handbook.pdf, p. 6]."
+RAG-07,Who should employees contact about workplace harassment?,RAG,RAG,True,True,PASS,,,4.55,,"Depending on the situation, employees can choose to contact:
+
+* **HR**: Employees may reach out to HR in any case of harassment, and should contact HR as soon as possible in cases of serious harassment (such as sexual advances) or if their manager is involved in the claim [Employee-Handbook.pdf, p. 9].
+* **Offenders**: Employees may talk to offenders directly in an effort to resolve minor harassment, such as inappropriate jokes between colleagues, if they suspect the offender does not realize they are guilty [Employee-Handbook.pdf, p. 8]. This approach should be avoided with customers or stakeholders [Employee-Handbook.pdf, p. 8].
+* **Your manager**: Employees may reach out to their manager if customers, stakeholders, or team members are involved in the claim [Employee-Handbook.pdf, p. 8]."
+RAG-08,What precautions should employees take when handling confidential documents?,RAG,RAG,True,True,PASS,,,5.85,,"Based on the provided handbook, when handling confidential information and documents, employees must take the following precautions:
+
+* Lock or secure confidential information at all times [Employee-Handbook.pdf, p. 7].
+* Shred confidential documents when they are no longer needed [Employee-Handbook.pdf, p. 7].
+* Make sure you view confidential information on secure devices only [Employee-Handbook.pdf, p. 7].
+* Only disclose information to other employees when it is necessary and authorized [Employee-Handbook.pdf, p. 7].
+* Keep confidential documents inside the company's premises unless it is absolutely necessary to move them [Employee-Handbook.pdf, p. 7].
+
+Employees must not:
+* Use confidential information for personal benefit or profit [Employee-Handbook.pdf, p. 7].
+* Disclose confidential information to anyone outside of the company [Employee-Handbook.pdf, p. 7].
+* Replicate confidential documents and files and store them on insecure devices [Employee-Handbook.pdf, p. 7]."
+DB-01,Who is the highest-paid employee?,DATABASE,DATABASE,True,True,PASS,,,5.86,,The highest-paid employee in the company is named John with a salary of ₹95000.0.
+DB-02,Was John present on 14 December 2026?,DATABASE,DATABASE,True,True,PASS,,,2.87,,"Yes, John was present on 14 December 2026."
+DB-03,How many employees work in the company?,DATABASE,DATABASE,True,True,PASS,,,2.2,,The company has a total of 15 employees.
+DB-04,Show Arun's salary history.,DATABASE,DATABASE,True,True,PASS,,,3.91,,"Arun's salary history shows two entries:
+- From 2021-01-15 to 2023-01-01, Arun's salary was ₹80,000.00.
+- From 2023-01-02 onwards, Arun's salary is ₹90,000.00."
+DB-05,How many employees are in the Engineering department?,DATABASE,DATABASE,True,True,PASS,,,4.77,,The Engineering department has 4 employees.
+DB-06,What is Arun's current salary?,DATABASE,DATABASE,True,True,PASS,,,2.7,,"Arun's current salary is ₹90,000."
+DB-07,Was Priya absent on 14 December 2026?,DATABASE,DATABASE,True,True,PASS,,,3.01,,Priya was absent on 14 December 2026.
+DB-08,How many employees belong to the Human Resources department?,DATABASE,DATABASE,True,True,PASS,,,3.15,,"Based on the information provided, the Human Resources department has 3 employees."
+DB-09,Which employee has the highest salary in the company?,DATABASE,DATABASE,True,True,PASS,,,6.9,,The highest-paid employee in the company is named John with a salary of ₹95000.0.
+DBT-01,Which department has the highest average salary?,DATABASE,DATABASE,True,True,PASS,,,6.15,,"The department with the highest average salary is Engineering with an average salary of ₹77,500.00."
+DBT-02,Give me the company's attendance summary for 14 December 2026.,DATABASE,DATABASE,True,True,PASS,,,4.82,,"The company's attendance summary for 14 December 2026 shows:
+- Total records: 15 employees
+- Present employees: 9
+- Absent employees: 4
+- Late employees: 2
+
+Is there anything else you need to know about this date?"
+DBT-03,What is the total salary expenditure across all departments?,DATABASE,DATABASE,True,True,PASS,,,3.57,,"The total salary expenditure across all company departments is ₹1,085,000.0."
+DBT-04,Compare the average salaries across the departments.,DATABASE,DATABASE,True,True,PASS,,,9.33,,"The average salaries across the departments are as follows:
+
+- Engineering: Average Salary - ₹77,500.00, Highest Salary - ₹90,000.00, Lowest Salary - ₹65,000.00
+- Finance: Average Salary - ₹74,333.33, Highest Salary - ₹95,000.00, Lowest Salary - ₹58,000.00
+- Marketing: Average Salary - ₹72,000.00, Highest Salary - ₹82,000.00, Lowest Salary - ₹62,000.00
+- Sales: Average Salary - ₹69,333.33, Highest Salary - ₹88,000.00, Lowest Salary - ₹52,000.00
+- Human Resources: Average Salary - ₹66,666.67, Highest Salary - ₹85,000.00, Lowest Salary - ₹55,000.00"
+DBT-05,What is the total salary expenditure of the company?,DATABASE,DATABASE,True,True,PASS,,,3.67,,"The total salary expenditure of the company is 1,085,000 INR."
+DBT-06,Show the employee count for every department.,DATABASE,DATABASE,True,True,PASS,,,6.75,,"The employee counts for every department are as follows:
+
+- Engineering (Bengaluru): 4 employees
+- Finance (Mumbai): 3 employees
+- Human Resources (Bengaluru): 3 employees
+- Marketing (Bengaluru): 2 employees
+- Sales (Delhi): 3 employees
+
+These details include the department name, location, employee count, average salary, highest salary, and lowest salary for each department."
+DBT-07,"How many employees were present, absent, and late on 14 December 2026?",DATABASE,DATABASE,True,True,PASS,,,4.34,,"On 14 December 2026, there were:
+- 9 employees present,
+- 4 employees absent, and
+- 2 employees late according to the daily attendance summary."
+BOTH-01,"What is the attendance policy, and was John present on 14 December 2026?",BOTH,BOTH,True,True,PASS,,,5.32,,"
+### Company Policy
+
+Based on the provided handbook, the attendance policy includes the following:
+
+* Employees are expected to be present during their scheduled working hours [Employee-Handbook.pdf, p. 6].
+* If an emergency prevents an employee from coming to work one day, they should contact their manager as soon as possible [Employee-Handbook.pdf, p. 6].
+* The company will excuse unreported absences in cases of serious accidents or acute medical emergencies [Employee-Handbook.pdf, p. 6].
+* Whenever possible, the company should know when an employee will not be coming in [Employee-Handbook.pdf, p. 6].
+
+### Employee Database Record
+
+John was present on 14 December 2026.
+"
+BOTH-02,"What is the attendance policy, and was Priya absent on 14 December 2026?",BOTH,BOTH,True,True,PASS,,,7.13,,"
+### Company Policy
+
+Based on the provided handbook, the attendance policy includes the following:
+
+* Employees are expected to be present during their scheduled working hours [Employee-Handbook.pdf, p. 6].
+* If an emergency prevents an employee from coming to work one day, they should contact their manager as soon as possible [Employee-Handbook.pdf, p. 6].
+* Whenever possible, the company should know when an employee will not be coming in [Employee-Handbook.pdf, p. 6].
+* Unreported absences will be excused in cases of serious accidents or acute medical emergencies [Employee-Handbook.pdf, p. 6].
+
+### Employee Database Record
+
+Priya was absent on 14 December 2026.
+"
+BOTH-03,"What are the confidentiality rules, and what is Arun's current salary?",BOTH,BOTH,True,True,PASS,,,7.1,,"
+### Company Policy
+
+Based on the provided handbook, the confidentiality rules include the following employee responsibilities:
+
+**You must:**
+* Lock or secure confidential information at all times [Employee-Handbook.pdf, p. 7].
+* Shred confidential documents when they’re no longer needed [Employee-Handbook.pdf, p. 7].
+* Make sure you view confidential information on secure devices only [Employee-Handbook.pdf, p. 7].
+* Only disclose information to other employees when it’s necessary and authorized [Employee-Handbook.pdf, p. 7].
+* Keep confidential documents inside the company’s premises unless it’s absolutely necessary to move them [Employee-Handbook.pdf, p. 7].
+
+**You must not:**
+* Use confidential information for your personal benefit or profit [Employee-Handbook.pdf, p. 7].
+* Disclose confidential information to anyone outside of the company [Employee-Handbook.pdf, p. 7].
+* Replicate confidential documents and files and store them on insecure devices [Employee-Handbook.pdf, p. 7].
+
+### Employee Database Record
+
+Arun's current salary is ₹90,000.
+"
+BOTH-04,"How should employees report workplace harassment, and who is the highest-paid employee?",BOTH,BOTH,True,True,PASS,,,5.48,,"
+### Company Policy
+
+If you are being harassed, you may choose to talk to any of the following people:
+
+* **Offenders:** You can talk to offenders directly in an effort to resolve the harassment if you suspect they do not realize they are guilty of it [Employee-Handbook.pdf, p. 8]. This tactic is appropriate for cases of minor harassment, but you should avoid using it with customers or stakeholders [Employee-Handbook.pdf, p. 8].
+* **HR:** You can reach out to HR in any case of harassment no matter how minor it may seem [Employee-Handbook.pdf, p. 9]. For your safety, you should contact HR as soon as possible in cases of serious harassment (such as sexual advances) or if your manager is involved in your claim [Employee-Handbook.pdf, p. 9].
+* **Your manager:** You may reach out to your manager if customers, stakeholders, or team members are involved in your claim [Employee-Handbook.pdf, p. 8].
+
+### Employee Database Record
+
+The highest-paid employee in the company is named John with a salary of ₹95000.0.
+"
+BOTH-05,"What should employees do if they suspect workplace violence, and how many employees work in the company?",BOTH,BOTH,True,True,PASS,,,6.59,violence -> being violent,"
+### Company Policy
+
+Based on the provided handbook, employees should:
+
+* Report to HR if they suspect or know that someone is being violent [Employee-Handbook.pdf, p. 9].
+
+### Employee Database Record
+
+The company has a total of 15 employees.
+"
+BOTH-06,"What is the attendance policy, and how many employees were absent on 14 December 2026?",BOTH,BOTH,True,True,PASS,,,8.36,,"
+### Company Policy
+
+Based on the provided handbook, the attendance policy is as follows:
+
+* Employees are expected to be present during scheduled working hours [Employee-Handbook.pdf, p. 6].
+* If an emergency prevents an employee from coming to work one day, the employee should contact their manager as soon as possible [Employee-Handbook.pdf, p. 6].
+* The company will excuse unreported absences in cases of serious accidents and acute medical emergencies [Employee-Handbook.pdf, p. 6].
+* Whenever possible, the company should know when an employee will not be coming in [Employee-Handbook.pdf, p. 6].
+
+### Employee Database Record
+
+4 employees were absent on 14 December 2026.
+"
+EDGE-01,Which departments have offices in Bengaluru?,DATABASE,DATABASE,True,True,PASS,,,3.06,,"The departments with offices in Bengaluru are Engineering, Human Resources, and Marketing."
+EDGE-02,How many departments does the company have?,DATABASE,DATABASE,True,True,PASS,,,3.23,,The company has 5 departments based on the information provided.

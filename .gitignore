@@ -1,0 +1,58 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Vector database
+database/chroma_db/
+
+# Generated databases
+database/*.db
+database/*.sqlite3
+database/*.duckdb
+
+# Logs and temporary files
+*.log
+logs/
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# dbt generated files
+enterprise_analytics/target/
+enterprise_analytics/logs/
+
+# Local dbt profile
+profiles.yml
+
+# Temporary diagnostic files
+check_*.py
+test_gemini.py
+
+# Local package inventory
+installed_packages.txt
+
+# Generated DuckDB files anywhere in the project
+*.duckdb
+
+# Backup Python files
+*_backup.py
